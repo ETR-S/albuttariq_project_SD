@@ -20,6 +20,7 @@ LIMIT_CASES = [
 SPECIAL_CASES = [
     (True, 5, "confirmed"),  # example: consent given
     (False,47,"held"), # TC 3
+    (False,48,"cancelled") # TC 4
 ]
 
 
