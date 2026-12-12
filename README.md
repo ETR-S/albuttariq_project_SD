@@ -7,6 +7,8 @@ A Python booking rule engine for students and school trip organizers that valida
 1. Import `can_book(booked_seats, days_before_trip)` and `booking_status(has_consent, hours_since_booking)` from `rules.py`.
 2. Call `can_book` with the current booked seats and remaining days to get `"booked"`, `"waiting_list"`, or `"closed"`.
 3. Call `booking_status` with parental consent status and elapsed hours to get `"confirmed"`, `"held"`, or `"cancelled"`.
+4. Run pytest in the terminal to verify that all booking rule tests pass.
+
 
 ## How to add a change
 1. Create a new branch from `main` using your name (for example, `feature-name`).
